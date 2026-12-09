@@ -12,4 +12,4 @@ To compile, see [Building Godot 4.2 for Wii U](https://github.com/Homebrodot/God
 
 Currently, this repo can be successfully compiled with the editor, and a Wii U option will appear in the export options. **However, export templates do not yet compile.**
 
-If you have any questions, join [The Homebrodot Discord](https://discord.gg/mYzXDke5yv), [c08o's Discord](https://discord.com/invite/Mu6YUEmerN), or make an issue here on GitHub.
+If you have any questions, make an issue or start a discussion here on GitHub.
